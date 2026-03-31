@@ -1,0 +1,27 @@
+.DS_Store
+
+# Local review screenshots
+/alignment-audit-*.png
+/current-home.png
+/hero-animation-pass*.png
+/hero-real-pass*.png
+/logo-fix-*.png
+/pixel-hero-pass-*.png
+/redesign-home.png
+
+# Unused local asset experiments
+/assets/goodyear-logo-cropped.png
+/assets/goodyear-logo-local.png
+/assets/goodyear-logo-wiki.png
+/assets/goodyear-logo.png
+/assets/hero-suv-real.jpg
+/assets/hero-suv.png
+/assets/hero-tyre-real.png
+/assets/hero-wheel-front-crop.png
+/assets/hero-wheel-front-tight.png
+/assets/hero-wheel-photo.jpg
+/assets/hero-wheel-real-trim.png
+/assets/hero-wheel-real.png
+/assets/hero-wheel-rear-crop.png
+/assets/hero-wheel-rear-tight.png
+/assets/hero-wheel.svg
